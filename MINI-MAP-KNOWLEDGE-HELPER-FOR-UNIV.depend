@@ -1,0 +1,29 @@
+# depslib dependency file v1.0
+1767495966 source:d:\struktur-data-telkom-university-praktikum\tubes-std-cli_based\mini-map-knowledge-helper-for-univ\main.cpp
+	"minimaphelper.h"
+
+1767495947 d:\struktur-data-telkom-university-praktikum\tubes-std-cli_based\mini-map-knowledge-helper-for-univ\minimaphelper.h
+	<iostream>
+	<string>
+	<fstream>
+	<cmath>
+	<iomanip>
+	<vector>
+
+1767496274 source:d:\struktur-data-telkom-university-praktikum\tubes-std-cli_based\mini-map-knowledge-helper-for-univ\minimaphelper.cpp
+	"minimaphelper.h"
+
+1768119518 source:d:\nubes\tubes\main.cpp
+	"minimaphelper.h"
+
+1768119518 d:\nubes\tubes\minimaphelper.h
+	<iostream>
+	<string>
+	<fstream>
+	<cmath>
+	<iomanip>
+	<vector>
+
+1768119518 source:d:\nubes\tubes\minimaphelper.cpp
+	"minimaphelper.h"
+

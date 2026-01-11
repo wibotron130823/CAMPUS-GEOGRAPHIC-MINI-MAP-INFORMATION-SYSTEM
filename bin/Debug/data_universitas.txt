@@ -1,0 +1,25 @@
+12
+Gate_Utama -6.9730 107.6300 2 Pos_Sekuriti Parkir
+Rektorat -6.9735 107.6310 3 Lobby ATM_Center Galeri
+GKU_A -6.9745 107.6305 2 Aula Kelas
+GKU_B -6.9755 107.6305 2 Kelas Minimarket
+Perpustakaan -6.9740 107.6325 3 Ruang_Baca Wifi Cafe
+Lab_Teknik -6.9750 107.6335 2 Lab_Komputer Lab_Bahasa
+Kantin_Pusat -6.9760 107.6320 2 Pujasera Fotocopy
+Student_Center -6.9770 107.6315 2 Sekretariat Teater
+Masjid_Kampus -6.9725 107.6320 2 Aula_Shalat Taman
+Asrama_Putra -6.9780 107.6300 2 Laundry Kantin_Kecil
+Asrama_Putri -6.9780 107.6330 2 Laundry Salon
+Sport_Hall -6.9765 107.6340 2 Gym Lap_Basket
+0 1 0 0 0 0 0 0 1 0 0 0
+1 0 1 0 1 0 0 0 1 0 0 0
+0 1 0 1 1 0 0 0 0 0 0 0
+0 0 1 0 0 0 1 1 0 1 0 0
+0 1 1 0 0 1 1 0 0 0 0 0
+0 0 0 0 1 0 0 0 0 0 0 1
+0 0 0 1 1 0 0 1 0 0 1 0
+0 0 0 1 0 0 1 0 0 1 1 0
+1 1 0 0 0 0 0 0 0 0 0 0
+0 0 0 1 0 0 0 1 0 0 0 0
+0 0 0 0 0 0 1 1 0 0 0 1
+0 0 0 0 0 1 0 0 0 0 1 0
